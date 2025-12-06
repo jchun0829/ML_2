@@ -2,3 +2,5 @@ hydra-core
 polars
 pandas
 pyarrow
+matplotlib
+scikit-learn
