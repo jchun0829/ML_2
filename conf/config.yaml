@@ -1,0 +1,8 @@
+# 실험 조건
+experiment:
+  region_name: "NYC_All"
+  min_passengers: 1
+
+# 데이터 경로
+data:
+  file_path: "data/train.csv"
