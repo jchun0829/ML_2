@@ -1,8 +1,17 @@
-# 실험 조건
+# conf/config.yaml
+
+# 1. 실험 조건 (데이터 필터링)
 experiment:
   region_name: "NYC_All"
   min_passengers: 1
 
-# 데이터 경로
+# 2. 데이터 경로
 data:
   file_path: "data/train.csv"
+
+# 3. [NEW] 머신러닝 모델 설정
+model:
+  name: "RandomForest"
+  n_estimators: 10      # 나무의 개수 (많을수록 정확하지만 느림)
+  max_depth: 5          # 나무의 깊이 (깊을수록 복잡한 패턴 학습)
+  test_size: 0.2        # 테스트 데이터 비율 (20%)
